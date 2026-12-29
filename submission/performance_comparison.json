@@ -1,0 +1,30 @@
+[
+  {
+    "preset": "480_stride3",
+    "status": "completed",
+    "seconds": 38.724668400000155,
+    "frames_read": 600,
+    "frames_written": 600,
+    "stage_timings": {
+      "decode_seconds": 1.0992649999986952,
+      "detection_tracking_seconds": 12.07412990000239,
+      "annotation_write_seconds": 10.434260200003564,
+      "encode_seconds": 1.7923760999999558
+    },
+    "directory": "outputs\\20261112_230603_8b9be0e1"
+  },
+  {
+    "preset": "fast_preset",
+    "status": "completed",
+    "seconds": 7.259041000000025,
+    "frames_read": 600,
+    "frames_written": 120,
+    "stage_timings": {
+      "decode_seconds": 0.8377609999993183,
+      "detection_tracking_seconds": 3.75996369999757,
+      "annotation_write_seconds": 1.4162774999983867,
+      "encode_seconds": 0.562514100000044
+    },
+    "directory": "outputs\\20261112_230642_cae3d379"
+  }
+]

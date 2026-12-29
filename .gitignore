@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+.yolo/
+__pycache__/
+.pytest_cache/
+outputs/*
+!outputs/.gitkeep
+models/*.pt
+data/*.mp4
+tmp/

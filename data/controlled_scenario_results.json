@@ -1,0 +1,83 @@
+{
+  "scope": "Synthetic tracking observations only; no YOLO/ByteTrack or real-video accuracy is tested.",
+  "threshold_seconds": 2,
+  "all_passed": true,
+  "scenarios": [
+    {
+      "scenario": "outside_pass",
+      "expected_alerts": [],
+      "actual_alerts": [],
+      "passed": true
+    },
+    {
+      "scenario": "short_visit",
+      "expected_alerts": [],
+      "actual_alerts": [],
+      "passed": true
+    },
+    {
+      "scenario": "long_visit",
+      "expected_alerts": [
+        [
+          1,
+          2.0
+        ]
+      ],
+      "actual_alerts": [
+        [
+          1,
+          2.0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "exit_reentry",
+      "expected_alerts": [
+        [
+          1,
+          2.0
+        ],
+        [
+          1,
+          5.0
+        ]
+      ],
+      "actual_alerts": [
+        [
+          1,
+          2.0
+        ],
+        [
+          1,
+          5.0
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "two_people",
+      "expected_alerts": [
+        [
+          1,
+          2.0
+        ],
+        [
+          2,
+          2.0
+        ]
+      ],
+      "actual_alerts": [
+        [
+          1,
+          2.0
+        ],
+        [
+          2,
+          2.0
+        ]
+      ],
+      "passed": true
+    }
+  ]
+}

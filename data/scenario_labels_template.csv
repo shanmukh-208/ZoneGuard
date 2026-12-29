@@ -1,0 +1,6 @@
+scenario,window_start_seconds,window_end_seconds,tracking_id,expected_alert_seconds,reviewed
+outside_pass,,,,,False
+short_visit,,,,,False
+long_visit,,,,,False
+exit_reentry,,,,,False
+two_people,,,,,False
